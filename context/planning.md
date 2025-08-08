@@ -22,14 +22,15 @@ The agent operates through natural language interactions and uses markdown-based
 
 ### Backend Stack (Phase 1)
 
-| Layer              | Tool                   |
-| ------------------ | ---------------------- |
-| Agent logic        | Python 3.11+           |
-| API layer          | FastAPI                |
-| AI interaction     | OpenAI GPT-4o          |
-| Memory (optional)  | Supabase or local JSON |
-| Data validation    | Pydantic               |
-| Environment config | python-dotenv          |
+| Layer               | Tool                                                         |
+| ------------------- | ------------------------------------------------------------ |
+| Agent logic         | Python 3.11+                                                 |
+| API layer           | FastAPI                                                      |
+| AI interaction      | **Ollama** (running `mistral` or another open model locally) |
+| Compatibility Layer | OpenAI Python SDK (used to format requests for Ollama)       |
+| Memory (optional)   | Supabase or local JSON                                       |
+| Data validation     | Pydantic                                                     |
+| Environment config  | python-dotenv                                                |
 
 ### Context Directory
 
